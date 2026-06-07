@@ -1,0 +1,6 @@
+{
+  "name": "Skoolyn – Study by AI",
+  "description": "An elegant education app for Skoolyn featuring an immersive splash screen and a premium full-screen WebView for AI-guided learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
